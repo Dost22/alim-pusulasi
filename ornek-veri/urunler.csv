@@ -1,0 +1,28 @@
+﻿kod,ad,kategori,koli_adet,raf_fiyati,raf_omru_gun,stok,normal_toptanci,skt_tampon_gun
+ETI-CANGA45,ETİ Canga 45 g,Bar,16,25,210,4,B,7
+ETI-GOF29,ETİ Çikolatalı Gofret 29 g,Gofret,35,15,270,42,B,7
+ETI-PUF20,ETİ Puf Gold 20 g,Bisküvi,48,8,120,27,B,7
+ETI-TUT100,ETİ Tutku 100 g,Bisküvi,24,30,365,22,B,7
+ETI-BROW48,ETİ Browni Intense 48 g,Kek,16,25,180,23,B,7
+ETI-HOS142,ETİ Hoşbeş Fındıklı 142 g,Gofret,20,60,365,12,B,7
+ETI-BUR114,ETİ Burçak Çikolatalı 114 g,Bisküvi,12,40,210,12,B,7
+ULK-COKO30,Ülker Çokoprens 30 g,Bisküvi,24,10,270,17,A,7
+ULK-POT175,Ülker Pötibör 175 g,Bisküvi,16,37,365,11,A,7
+ULK-ALB40,Ülker Albeni 40 g,Çikolata,144,22.5,270,8,A,7
+ULK-HAL30,Ülker Halley 30 g,Çikolata,24,14,270,37,A,7
+ULK-DIDO47,Ülker Dido Sütlü Maxi 47 g,Gofret,108,38,270,11,A,7
+ULK-HAN82,Ülker Hanımeller Fındıklı Rulo 82 g,Bisküvi,18,25,240,9,A,7
+ULK-CIZI120,Ülker Çizi Çıtır 120 g,Kraker,10,60,210,8,A,7
+ULK-8KEK55,Ülker 8 Kek Çikolatalı 55 g,Kek,24,17,120,17,A,7
+GEN-SUT1L,UHT süt 1 L,Süt,12,65,120,18,D,3
+GEN-AYR300,Ayran 300 ml,Süt,20,18,25,50,D,2
+GEN-YOG1K,Yoğurt 1 kg,Süt,6,120,21,12,D,2
+GEN-MAK500,Makarna 500 g,Kuru gıda,20,28,730,26,E,7
+GEN-PIR1K,Baldo pirinç 1 kg,Kuru gıda,10,95,540,5,E,7
+GEN-SEK1K,Toz şeker 1 kg,Kuru gıda,10,55,720,4,E,7
+GEN-CAY1K,Siyah çay 1 kg,İçecek,12,380,730,2,E,7
+GEN-YAG1L,Ayçiçek yağı 1 L,Kuru gıda,12,115,365,9,E,7
+GEN-SU15,"Su 1,5 L",İçecek,6,12,365,80,D,7
+GEN-GAZ1L,Gazlı içecek 1 L,İçecek,12,45,180,17,E,7
+GEN-DET15,"Sıvı bulaşık deterjanı 1,5 L",Temizlik,12,109,730,3,D,30
+GEN-SAM500,Şampuan 500 ml,Kişisel bakım,12,140,900,2,E,30
